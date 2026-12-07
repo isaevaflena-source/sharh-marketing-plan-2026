@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:14:35.357Z",
+  "updatedAt": "2026-12-07T15:28:05.410Z",
   "source": "Bitrix24",
   "totalLeads": 3220,
   "channels": [
@@ -700,7 +700,7 @@
         {
           "leads": 566,
           "bad": 230,
-          "sales": 161
+          "sales": 162
         }
       ],
       "days": {
@@ -867,7 +867,7 @@
         "2026-08-25": {
           "leads": 119,
           "bad": 39,
-          "sales": 40
+          "sales": 41
         },
         "2026-08-26": {
           "leads": 102,
