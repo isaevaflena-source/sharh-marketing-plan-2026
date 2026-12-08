@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T04:33:20.434Z",
+  "updatedAt": "2026-12-08T15:56:36.680Z",
   "source": "Bitrix24",
-  "totalLeads": 3220,
+  "totalLeads": 3219,
   "channels": [
     {
       "key": "influencer",
@@ -693,7 +693,7 @@
           "sales": 141
         },
         {
-          "leads": 670,
+          "leads": 669,
           "bad": 273,
           "sales": 173
         },
@@ -825,7 +825,7 @@
           "sales": 13
         },
         "2026-08-17": {
-          "leads": 118,
+          "leads": 117,
           "bad": 53,
           "sales": 35
         },
